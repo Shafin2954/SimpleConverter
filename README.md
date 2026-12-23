@@ -25,3 +25,7 @@ The compiled web app at the root of this repo (`index.html`, `main.dart.js`, `ca
 [Privacy policy](https://shafin2954.github.io/SimpleConverter/privacy.html) · [Request data deletion](https://shafin2954.github.io/SimpleConverter/delete-data.html)
 
 Suggestions are welcome: open an issue.
+
+## Licence
+
+[MIT](LICENSE)
